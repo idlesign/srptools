@@ -1,25 +1,29 @@
 # srptools installation
 
-Python `pip` package is required to install `srptools`.
-
-
-## From sources
-
-Use the following command line to install `srptools` from sources directory (containing `pyproject.toml`):
-
-    pip install .
-
+[uv](https://docs.astral.sh/uv/) is recommended for installation, though plain `pip` works too.
 
 ## From PyPI
 
-Alternatively you can install `srptools` from PyPI:
+Add the package to a project:
 
-    pip install srptools
+```bash
+uv add srptools
+```
 
-    ; Install with Click package for CLI:
-    pip install srptools[cli]
+or with pip:
 
+```bash
+pip install srptools
+```
 
-Use `-U` flag for upgrade:
+## From source
 
-    pip install -U srptools
+Clone the repository and synchronize its development environment:
+
+```bash
+git clone https://github.com/idlesign/srptools srptools
+cd srptools
+uv sync
+```
+
+Run commands in the project environment with `uv run`.
